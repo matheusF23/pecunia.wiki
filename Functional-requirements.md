@@ -1,5 +1,3 @@
-# Functional requirements
-
 - [001] - It must be possible to add multiple accounts. A 'wallet' by default and a button to add more.
 - [002] - It must be possible to remove accounts
 - [003] - It must be possible to add and remove money from accounts
