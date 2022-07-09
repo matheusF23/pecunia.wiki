@@ -1,3 +1,3 @@
 Welcome to the pecunia wiki!
 
-[Functional requirements]()
+## [Functional requirements](https://github.com/matheusF23/pecunia/wiki/Functional-requirements)
