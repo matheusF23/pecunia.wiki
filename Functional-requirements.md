@@ -2,14 +2,20 @@
 - [002] - It must be possible to remove accounts
 - [003] - It must be possible to add and remove money from accounts
 - [004] - It must be possible to change the account value
-- [005] - It must be possible to add multiple cards
+- [005] - It must be possible to add multiple credit cards
 - [005] - It must be possible to remove cards
-- [006] - It must be possible to edit the card limit
-- [007] - It must be possible to edit the card's expiration date
-- [008] - It must be possible to view the sum of all accounts
-- [009] - It must be possible to add income, expenses and card expenses
-- [010] - It must be possible to view the monthly balance between income and expenses (income-expenses)
-- [011] - It must be possible to repeat one income per month
-- [012] - It must be possible to repeat one expenses per month
-- [013] - It must be possible to split a card expense, and each installment must appear in its respective month
- 
+- [006] - It must be possible to edit the credit card limit
+- [007] - It must be possible to edit the credit card invoice closing date
+- [008] - It must be possible to edit the credit card's expiration date
+- [009] - It should be possible to choose whether an account can be accounted for in the sum of account values
+- [010] - It must be possible to add incomes, expenses and credit card expenses
+- [011] - It must be possible to view the monthly balance between income and expenses (income-expenses)
+- [012] - It must be possible to edit the frequency and duration period of one income
+- [013] - It must be possible to edit the frequency and duration period of one expenses
+- [014] - It must be possible to split a credit card expense, and each installment must appear in its respective month
+- [015] - A income must have this fields: date, description, tags and others
+- [016] - A expense must have this fields: date, description, tags and others
+- [017] - A credit card expense must have this fields: date, description, tags and others
+- [018] - It must be possible to choose if an income was received
+- [019] - It must be possible to choose if an expense was payed
+- [020] - It must be possible to choose if an credit card expense was payed
