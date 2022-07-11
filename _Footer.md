@@ -1,1 +1,1 @@
-Created by [Fernando de Oliveira](https://github.com/fernandoDeOliveira) e [Matheus Figueiredo](https://github.com/matheusF23)
+Created by [Fernando de Oliveira](https://github.com/fernandoDeOliveira) and [Matheus Figueiredo](https://github.com/matheusF23)
